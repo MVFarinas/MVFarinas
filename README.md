@@ -2,18 +2,18 @@
 
 > Don't wait for extraordinary opportunities. Seize common occasions and make them great. Weak men wait for opportunities; strong men make them.
 >
-> — Orison Swett Marden
+> Orison Swett Marden
 
 Currently, a Data Annotation Specialist at [Cohere](https://cohere.com/) and Junior Database Developer at [The Water Federation](https://www.abwaterco-op.com/).
 
 ## What I'm building
 
-- **imapped** — Plan your trip day by day, with your activities on a map (in development)
-- **[Railroad](https://www.markfarinas.com/railroad)** — Planning the moves in a rail yard
+- **imapped**: Plan your trip day by day, with your activities on a map (in development)
+- **[Railroad](https://www.markfarinas.com/railroad)**: Planning the moves in a rail yard
 
 ## Research
 
-- **JAMN Bot** — A policy assistant for students, published at IEEE SmartEdu 2026 ([paper](https://doi.org/10.1109/SWC69865.2026.11763986), [arXiv](https://arxiv.org/abs/2611.32266), [code & data](https://doi.org/10.5281/zenodo.21569635))
+- **JAMN Bot**: A policy assistant for students, published at IEEE SmartEdu 2026 ([paper](https://doi.org/10.1109/SWC69865.2026.11763986), [arXiv](https://arxiv.org/abs/2611.32266), [code & data](https://doi.org/10.5281/zenodo.21569635))
 
 ## Connect
 
