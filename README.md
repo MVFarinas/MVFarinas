@@ -17,9 +17,9 @@ Currently, a Data Annotation Specialist at [Cohere](https://cohere.com/) and Jun
 
 ## Connect
 
-- [markfarinas.com](https://www.markfarinas.com/)
-- [linkedin.com/in/markvincentfarinas](https://www.linkedin.com/in/markvincentfarinas/)
-- [x.com/MVAFCode](https://x.com/MVAFCode)
+- [Personal Site](https://www.markfarinas.com/)
+- [LinkedIn](https://www.linkedin.com/in/markvincentfarinas/)
+- [Twitter](https://x.com/MVAFCode)
 
 <details>
 <summary><b>Tech stack</b></summary>
