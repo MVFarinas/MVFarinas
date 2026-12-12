@@ -6,10 +6,10 @@
 
 Currently, a Data Annotation Specialist at [Cohere](https://cohere.com/) and Junior Database Developer at [The Water Federation](https://www.abwaterco-op.com/).
 
-## What I'm building
+## Startup work
 
-- **imapped**: Plan your trip day by day, with your activities on a map (in development)
-- **[Railroad](https://www.markfarinas.com/railroad)**: Planning the moves in a rail yard
+- **imapped**: the last itinerary app you'll download
+- **[Railroad](https://www.markfarinas.com/railroad)**: movements and logistics for the rail industry
 
 ## Research
 
