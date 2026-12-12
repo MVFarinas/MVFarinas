@@ -8,8 +8,8 @@ Currently, a Data Annotation Specialist at [Cohere](https://cohere.com/) and Jun
 
 ## Startup work
 
-- **imapped**: the last itinerary app you'll download
-- **[Railroad](https://www.markfarinas.com/railroad)**: movements and logistics for the rail industry
+- **imapped**: The last itinerary app you'll download
+- **[Railroad](https://www.markfarinas.com/railroad)**: Movements and logistics for the rail industry
 
 ## Research
 
